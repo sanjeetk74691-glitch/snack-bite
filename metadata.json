@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Game Snack Bite",
+  "description": "The ultimate snack generator for gamers. Get AI-powered snack recipes, visual previews, and chef tips tailored to your gaming genre and intensity.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
